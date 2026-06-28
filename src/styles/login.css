@@ -1,0 +1,202 @@
+.login-page {
+  min-height: 100vh;
+  background: #f4f4f4;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.login-illustration {
+  background: #eeeeee;
+  border-right: 1px solid #dddddd;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  text-align: center;
+  padding: 40px;
+}
+
+.login-logo,
+.login-mobile-logo {
+  width: 170px;
+  height: 170px;
+  border: none;
+  border-radius: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.login-logo img,
+.login-mobile-logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.login-illustration h1 {
+  font-size: 34px;
+  color: #222;
+}
+
+.login-illustration p {
+  color: #666;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-size: 13px;
+}
+
+.login-card {
+  background: #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 48px;
+  max-width: 520px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.login-mobile-logo {
+  display: none;
+  margin: 0 auto 28px;
+}
+
+.login-card h2 {
+  font-size: 30px;
+  margin-bottom: 8px;
+}
+
+.login-card > p {
+  color: #666;
+  margin-bottom: 32px;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.login-form label {
+  font-weight: 600;
+  color: #222;
+}
+
+.input-group {
+  margin-top: 8px;
+  height: 52px;
+  border: 1px solid #cccccc;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 14px;
+  background: #fff;
+}
+
+.input-group input {
+  border: none;
+  outline: none;
+  flex: 1;
+  font-size: 15px;
+}
+
+.input-group svg {
+  color: #555;
+}
+
+.forgot-password {
+  align-self: flex-end;
+  font-size: 14px;
+  text-decoration: underline;
+  color: #333;
+}
+
+.primary-button {
+  height: 52px;
+  border: none;
+  border-radius: 10px;
+  background: #222;
+  color: #fff;
+  font-weight: 700;
+  font-size: 16px;
+}
+
+.login-divider {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 30px 0 20px;
+  color: #777;
+  font-size: 14px;
+}
+
+.login-divider span {
+  flex: 1;
+  height: 1px;
+  background: #dddddd;
+}
+
+.social-buttons {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.social-buttons button {
+  height: 48px;
+  border-radius: 10px;
+  border: 1px solid #cccccc;
+  background: #fff;
+  font-weight: 700;
+}
+
+.create-account {
+  margin-top: 28px;
+  text-align: center;
+  color: #666;
+}
+
+.create-account a {
+  color: #222;
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .login-page {
+    grid-template-columns: 1fr;
+    padding: 24px;
+  }
+
+  .login-illustration {
+    display: none;
+  }
+
+  .login-card {
+    min-height: calc(100vh - 48px);
+    border-radius: 28px;
+    border: 1px solid #dddddd;
+    padding: 32px 24px;
+    justify-content: center;
+  }
+
+  .login-mobile-logo {
+    display: flex;
+  }
+
+  .login-card h2,
+  .login-card > p {
+    text-align: center;
+  }
+
+  .login-card h2 {
+    font-size: 24px;
+  }
+}
+
+.logo img {
+    width: 220px;
+}

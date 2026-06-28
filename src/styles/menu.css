@@ -1,0 +1,268 @@
+.menu-page {
+  min-height: 100vh;
+  background: #f4f4f4;
+  padding: 32px;
+  padding-bottom: 110px;
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.menu-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+
+.menu-header h1 {
+  font-size: 32px;
+}
+
+.menu-header p {
+  margin-top: 4px;
+  color: #666;
+}
+
+.menu-icon-button {
+  width: 44px;
+  height: 44px;
+  border: 1px solid #cccccc;
+  background: #ffffff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.menu-search {
+  height: 54px;
+  background: #ffffff;
+  border: 1px solid #dddddd;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 16px;
+  margin-bottom: 18px;
+}
+
+.menu-search input {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 15px;
+}
+
+.menu-categories {
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+  padding-bottom: 8px;
+  margin-bottom: 26px;
+}
+
+.menu-categories button {
+  border: 1px solid #cccccc;
+  background: #ffffff;
+  border-radius: 999px;
+  padding: 12px 18px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.menu-categories button.active {
+  background: #222;
+  color: #ffffff;
+}
+
+.menu-content {
+  background: #ffffff;
+  border: 1px solid #dddddd;
+  border-radius: 24px;
+  padding: 24px;
+}
+
+.menu-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.menu-title h2 {
+  font-size: 22px;
+}
+
+.menu-title span {
+  color: #666;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.menu-product-card {
+  border: 1px solid #dddddd;
+  border-radius: 18px;
+  overflow: hidden;
+  cursor: pointer;
+  background: #ffffff;
+}
+
+.menu-product-image {
+  height: 150px;
+  background: #eeeeee;
+  border-bottom: 1px solid #dddddd;
+}
+
+.menu-product-info {
+  padding: 18px;
+}
+
+.menu-product-info span {
+  color: #666;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.menu-product-info h3 {
+  margin: 8px 0;
+  font-size: 17px;
+}
+
+.menu-product-info p {
+  color: #666;
+  font-size: 14px;
+  line-height: 1.4;
+  min-height: 40px;
+}
+
+.menu-product-footer {
+  margin-top: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.menu-product-footer strong {
+  font-size: 18px;
+}
+
+.menu-product-footer button {
+  border: none;
+  border-radius: 8px;
+  background: #222;
+  color: #ffffff;
+  font-weight: 700;
+  padding: 10px 14px;
+}
+
+@media (max-width: 900px) {
+  .menu-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .menu-page {
+    padding: 24px;
+    padding-bottom: 110px;
+  }
+
+  .menu-header h1 {
+    font-size: 24px;
+  }
+
+  .menu-content {
+    background: transparent;
+    border: none;
+    padding: 0;
+  }
+
+  .menu-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .menu-product-card {
+    display: grid;
+    grid-template-columns: 110px 1fr;
+  }
+
+  .menu-product-image {
+    height: 100%;
+    min-height: 140px;
+    border-bottom: none;
+    border-right: 1px solid #dddddd;
+  }
+
+  .menu-product-info p {
+    min-height: auto;
+  }
+
+  .menu-product-footer {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .menu-product-footer button {
+    width: 100%;
+  }
+}
+.empty-menu {
+  border: 1px dashed #bbbbbb;
+  border-radius: 18px;
+  padding: 32px;
+  text-align: center;
+  background: #f7f7f7;
+}
+
+.empty-menu h3 {
+  margin-bottom: 8px;
+}
+
+.empty-menu p {
+  color: #666;
+  margin-bottom: 18px;
+}
+
+.empty-menu button {
+  height: 44px;
+  border: none;
+  border-radius: 10px;
+  background: #222;
+  color: #ffffff;
+  padding: 0 18px;
+  font-weight: 700;
+}
+.menu-product-card {
+  position: relative;
+}
+
+.menu-favorite-button {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 38px;
+  height: 38px;
+  border: 1px solid #cccccc;
+  border-radius: 50%;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.menu-favorite-button.active {
+  background: #222;
+  color: #ffffff;
+  border-color: #222;
+}
+
+.menu-product-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}

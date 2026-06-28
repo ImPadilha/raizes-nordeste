@@ -1,0 +1,129 @@
+.register-page {
+  min-height: 100vh;
+  background: #f4f4f4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 32px;
+}
+
+.register-card {
+  width: 100%;
+  max-width: 620px;
+  background: #ffffff;
+  border: 1px solid #dddddd;
+  border-radius: 28px;
+  padding: 32px;
+  position: relative;
+}
+
+.register-back {
+  width: 42px;
+  height: 42px;
+  border: 1px solid #cccccc;
+  border-radius: 50%;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 22px;
+}
+
+.register-logo {
+  width: 160px;
+  height: 160px;
+  border: none;
+  border-radius: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 16px;
+}
+
+.register-logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.register-card h1 {
+  text-align: center;
+  font-size: 30px;
+  margin-bottom: 8px;
+}
+
+.register-card > p {
+  text-align: center;
+  color: #666;
+  line-height: 1.5;
+  margin-bottom: 28px;
+}
+
+.register-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.register-form label {
+  font-weight: 700;
+}
+
+.consent-box {
+  background: #f7f7f7;
+  border: 1px solid #dddddd;
+  border-radius: 16px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.checkbox-line {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-weight: 400 !important;
+  color: #555;
+  line-height: 1.4;
+}
+
+.checkbox-line input {
+  margin-top: 3px;
+}
+
+.register-button {
+  height: 52px;
+  border: none;
+  border-radius: 12px;
+  background: #222;
+  color: #ffffff;
+  font-weight: 800;
+  font-size: 16px;
+}
+
+.login-link {
+  text-align: center;
+  margin-top: 22px;
+  color: #666;
+}
+
+.login-link a {
+  color: #222;
+  font-weight: 800;
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .register-page {
+    padding: 24px;
+  }
+
+  .register-card {
+    padding: 24px;
+  }
+
+  .register-card h1 {
+    font-size: 24px;
+  }
+}
